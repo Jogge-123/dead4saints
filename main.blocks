@@ -1,0 +1,52 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable type="KIND_SpriteKind" id="DAZsY}m+Eh~;pdDtah5S">Player</variable><variable type="KIND_SpriteKind" id="4PH_n7oFp,CcO~0`$-$r">Projectile</variable><variable type="KIND_SpriteKind" id="Dy~_(0}OMo8$J6xUA5hP">Food</variable><variable type="KIND_SpriteKind" id="rl)KyObPO7sln;5]b$x8">Enemy</variable><variable id="um#db?`:KP0?wR(%Jse:">mySprite</variable><variable id="p(g_{SKmt#yv5[ekISKw">shoot</variable><variable id="oZR/;pme6CeDy]2FQiX(">shootDirection</variable><variable id="{mOr*n?;vBwD-]QeNtoD">mySprite2</variable><variable id="^(|77{U;UA?9XpR@hSO[">projectile</variable><variable id="k[JV1ENu73yA4EQ+|rX5">myEnemy</variable></variables><block type="pxt-on-start" id="l73O#G6O?Y]PcYMcjQlG" x="0" y="0"><statement name="HANDLER"><block type="set_current_tilemap" id="iM8{pwN1qDm~Dmur2dR8"><value name="tilemap"><shadow type="tiles_tilemap_editor" id="B$iD^5mA`ZgD(SeL?#Xc"><field name="tilemap">tilemap`level1`</field><data>{"commentRefs":[],"fieldData":{"tilemap":"level1"}}</data></shadow></value><next><block type="variables_set" id="x:vgxhx=}jACnUfhRH}a"><field name="VAR" id="um#db?`:KP0?wR(%Jse:">mySprite</field><value name="VALUE"><shadow type="math_number" id="I6]pJcBfK:P=oN8/I|Vl"><field name="NUM">0</field></shadow><block type="spritescreate" id="Y.mdG%z(Qy~TlovKV5nL"><value name="img"><shadow type="screen_image_picker" id="rz-30.op`.q1A#}r|ph-"><field name="img">img`
+. . . f f f f f f f f f . . . . 
+. . . f f f f f f f f f . . . . 
+. . . f 4 4 4 4 4 4 4 f . . . . 
+. . . . 4 f 4 4 4 f 4 . . . . . 
+. . . . 4 4 f f f 4 4 . . . . . 
+. . 8 8 8 8 9 4 9 8 8 8 8 . . . 
+. . 8 8 8 8 8 9 8 8 8 8 8 . . . 
+. 8 8 8 8 8 8 9 8 8 8 8 8 8 . . 
+. 8 8 . 8 8 8 9 8 8 8 . 8 8 . . 
+. 8 8 . 8 8 8 9 8 8 8 . 8 8 . . 
+. 8 8 . 8 8 8 9 8 8 8 . 8 8 . . 
+. 4 4 . f f f f f f f . 4 4 . . 
+. . . . f f f f f f f . . . . . 
+. . . . f f f . f f f . . . . . 
+. . . . f f f . f f f . . . . . 
+. . . . f f f . f f f . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow><block type="screen_image_picker" id="|d3)hmyKTFO^hl14wjKp"><field name="img">img`
+. . . f f f f f f f f f . . . . 
+. . . f f f f f f f f f . . . . 
+. . . f 4 4 4 4 4 4 4 f . . . . 
+. . . . 4 f 4 4 4 f 4 . . . . . 
+. . . . 4 4 f f f 4 4 . . . . . 
+. . 8 8 8 8 9 4 9 8 8 8 8 . . . 
+. . 8 8 8 8 8 9 8 8 8 8 8 . . . 
+. 8 8 8 8 8 8 9 8 8 8 8 8 8 . . 
+. 8 8 . 8 8 8 9 8 8 8 . 8 8 . . 
+. 8 8 . 8 8 8 9 8 8 8 . 8 8 . . 
+. 8 8 . 8 8 8 9 8 8 8 . 8 8 . . 
+. 4 4 . f f f f f f f . 4 4 . . 
+. 4 4 . f f f f f f f . 4 4 . . 
+. . . . f f f . f f f . . . . . 
+. . . . f f f . f f f . . . . . 
+. . . . f f f . f f f . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></block></value><value name="kind"><shadow type="spritekind" id="{%((vjoHz3YR,w%5i00I"><field name="MEMBER">Player</field></shadow></value></block></value><next><block type="game_control_sprite" id="q|;du`G@S}!Z9CS`rZ#v"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="0" _input_init="true"></mutation><value name="sprite"><block type="variables_get" id="mPY%HFp|9^lw7,9aeCIV"><field name="VAR" id="um#db?`:KP0?wR(%Jse:">mySprite</field></block></value><value name="vx"><shadow type="spriteSpeedPicker" id="GylX-%fHMPR^/H-#(4A6"><field name="speed">100</field></shadow></value><value name="vy"><shadow type="spriteSpeedPicker" id="FM)D-j!DBfK2%5%9a(]v"><field name="speed">100</field></shadow></value><next><block type="camerafollow" id="At6@d7]izc3Y:R}LFx,g"><value name="sprite"><block type="variables_get" id="eCRX=CJf]-skn!iA1!E!"><field name="VAR" id="um#db?`:KP0?wR(%Jse:">mySprite</field></block></value><next><block type="variables_set" id="}aPkZT~55Jg4;H@%f-27"><field name="VAR" id="oZR/;pme6CeDy]2FQiX(">shootDirection</field><value name="VALUE"><shadow type="math_number" id="W1DxzbRli:pwHT-%gt6M"><field name="NUM">1</field></shadow></value></block></next></block></next></block></next></block></next></block></statement></block><block type="keyonevent" id="zp9qk/oi{.{}W#aMhfU[" x="494" y="231"><field name="button">controller.up</field><field name="event">ControllerButtonEvent.Pressed</field></block><block type="keyonevent" id="g#{lmb|+/6CN~=m7doY%" x="814" y="283"><field name="button">controller.right</field><field name="event">ControllerButtonEvent.Pressed</field></block><block type="keyonevent" id="{}JRlK0Fqy$V1Q,Zev7_" x="513" y="400"><field name="button">controller.left</field><field name="event">ControllerButtonEvent.Pressed</field></block><block type="keyonevent" id="7ZdId*PED5$xRk*+mC]l" x="836" y="409"><field name="button">controller.down</field><field name="event">ControllerButtonEvent.Pressed</field></block><block type="keyonevent" id="Q[VYZC%u%l@D,hu_V;@g" x="-90" y="473"><field name="button">controller.A</field><field name="event">ControllerButtonEvent.Pressed</field><statement name="HANDLER"><block type="variables_set" id="rXGU(}mk8z/=3XCLg9w1"><field name="VAR" id="^(|77{U;UA?9XpR@hSO[">projectile</field><value name="VALUE"><shadow type="math_number" id="@O:tl~uf|P,z!ri}S?qi"><field name="NUM">0</field></shadow><block type="spritescreateprojectilefromsprite" id="j|zQBWzEVwZC/m$mo{v:"><value name="img"><shadow type="screen_image_picker" id="Yr4H$*m`t~4n_7W,F*o_"><field name="img">img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . 4 f . . . . . . . 
+. . . . . . 4 4 4 4 . . . . . . 
+. . . . . . f 4 4 f . . . . . . 
+. . . . . . 4 4 4 4 . . . . . . 
+. . . . . . 4 4 f 4 . . . . . . 
+. . . . . . f 4 4 4 . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="sprite"><block type="variables_get" id="L7~O0Bb+!@,rA?V^M3$g"><field name="VAR" id="um#db?`:KP0?wR(%Jse:">mySprite</field></block></value><value name="vx"><shadow type="spriteSpeedPicker" id="OKVM~+k)wCcH`T%N*=$V"><field name="speed">0</field></shadow></value><value name="vy"><shadow type="spriteSpeedPicker" id="H.x.C.iZ*,4w5BY;0{$m"><field name="speed">0</field></shadow></value></block></value><next><block type="controls_if" id="_5K+i)ZvBhxG1E1|aAh!"><mutation elseif="2" else="1"></mutation><value name="IF0"><shadow type="logic_boolean" id="(US:n?h!N?Pf4/N0~key"><field name="BOOL">TRUE</field></shadow></value><value name="IF1"><shadow type="logic_boolean" id="?Q8EQr[fp(su!9:fFs)X"><field name="BOOL">FALSE</field></shadow></value><value name="IF2"><shadow type="logic_boolean" id="Gs3s8DvpcK~MX,o2^9VR"><field name="BOOL">FALSE</field></shadow></value></block></next></block></statement></block></xml>
