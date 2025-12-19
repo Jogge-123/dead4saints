@@ -1,10 +1,12 @@
 {
-    "name": "Dead4Saints",
+    "name": "Dead4Saints - Copy",
     "description": "",
     "dependencies": {
         "device": "*",
         "multiplayer": "*",
-        "animation": "*"
+        "animation": "*",
+        "arcade-character-animations": "github:microsoft/arcade-character-animations#v0.0.2",
+        "arcade-sprite-util": "github:jwunderl/arcade-sprite-util#v0.5.0"
     },
     "files": [
         "main.blocks",
@@ -20,11 +22,29 @@
         "test.ts"
     ],
     "targetVersions": {
-        "target": "2.0.62",
+        "target": "2.0.63",
         "targetId": "arcade"
     },
     "supportedTargets": [
         "arcade"
     ],
-    "preferredEditor": "blocksprj"
+    "preferredEditor": "blocksprj",
+    "palette": [
+        "#000000",
+        "#FFFFFF",
+        "#FF2121",
+        "#FF93C4",
+        "#FF8135",
+        "#FFF609",
+        "#249CA3",
+        "#78DC52",
+        "#003FAD",
+        "#87F2FF",
+        "#FF9500",
+        "#878787",
+        "#5C406c",
+        "#E5CDC4",
+        "#91463d",
+        "#000000"
+    ]
 }
